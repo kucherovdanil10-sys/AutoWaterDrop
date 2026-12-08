@@ -23,7 +23,7 @@ public void onInitializeClient() {
             "key.autowaterdrop.toggle",
             InputConstants.Type.KEYSYM,
             GLFW.GLFW_KEY_R,
-            "category.autowaterdrop"
+            KeyMapping.Category.MISC
     ));
 
     ClientTickEvents.END_CLIENT_TICK.register(client -> {
